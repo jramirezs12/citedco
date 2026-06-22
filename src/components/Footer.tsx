@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, MapPin } from 'lucide-react'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -52,21 +52,15 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-semibold mb-4">Contacto</h3>
             <ul className="space-y-3">
-              {/* TODO: Reemplazar con datos de contacto reales */}
               <li className="flex items-start gap-2 text-sm text-slate-400">
                 <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-gold-500" />
-                <span>Colombia</span>
+                <span>Carrera 13 # 83-19, Bogotá, Colombia</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-slate-400">
                 <Mail className="w-4 h-4 shrink-0 text-gold-500" />
-                <a href="mailto:info@citedco.org" className="hover:text-white transition-colors">
-                  info@citedco.org
+                <a href="mailto:administrador@fundacioncitedco.com" className="hover:text-white transition-colors">
+                  administrador@fundacioncitedco.com
                 </a>
-              </li>
-              <li className="flex items-center gap-2 text-sm text-slate-400">
-                <Phone className="w-4 h-4 shrink-0 text-gold-500" />
-                {/* TODO: Agregar teléfono real */}
-                <span>+57 (___) ___ ____</span>
               </li>
             </ul>
           </div>

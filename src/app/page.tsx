@@ -4,11 +4,14 @@ import {
   ArrowRight,
   Target,
   Eye,
-  FlaskConical,
+  Handshake,
   ClipboardCheck,
-  Rocket,
-  Landmark,
-  Megaphone,
+  Cpu,
+  Truck,
+  GraduationCap,
+  HeartHandshake,
+  MapPin,
+  Mail,
   FileText,
   ChevronDown,
 } from 'lucide-react'
@@ -17,29 +20,34 @@ import Footer from '@/components/Footer'
 
 const lineas = [
   {
-    icon: FlaskConical,
-    title: 'Proyectos de I+D+i',
-    desc: 'Realizar proyectos de investigación fundamental o industrial en cooperación con empresas e instituciones públicas o privadas, tanto nacionales como internacionales.',
+    icon: Handshake,
+    title: 'Cooperación y Articulación',
+    desc: 'Estimulamos la cooperación con el sector productivo, gremios, asociaciones y entes privados en programas de investigación, promoviendo la unidad nacional, la descentralización y la integración.',
   },
   {
     icon: ClipboardCheck,
-    title: 'Asesoría y Asistencia Técnica',
-    desc: 'Ofrecer diagnósticos tecnológicos, estudios de viabilidad, vigilancia y prospectiva tecnológica, y formación técnica especializada.',
+    title: 'Consultoría, Interventoría y Proyectos',
+    desc: 'Asesoramiento especializado a entidades públicas y privadas en formación, medio ambiente, estructuración de proyectos de inversión y ejecución de metas de los planes de desarrollo municipales o nacionales.',
   },
   {
-    icon: Rocket,
-    title: 'Fomento al Emprendimiento',
-    desc: 'Impulsar la investigación cooperativa en PYMES y el desarrollo de emprendedores digitales o empresas de la «nueva economía».',
+    icon: Cpu,
+    title: 'Transformación Digital y Tecnologías Avanzadas',
+    desc: 'Soluciones basadas en tecnologías emergentes como Blockchain, Big Data, analítica de datos e infraestructuras telemáticas, además de estrategias de Gobierno Digital, arquitectura de software y servicios en la nube.',
   },
   {
-    icon: Landmark,
-    title: 'Administración Electrónica',
-    desc: 'Prestar servicios de asesoramiento y transferencia tecnológica con especial interés en el ámbito del sector público y la gestión del conocimiento.',
+    icon: Truck,
+    title: 'Operación Logística',
+    desc: 'Operador logístico integral para la gestión, aprovisionamiento de bienes y servicios, y organización de eventos académicos, congresos, seminarios, talleres y actividades culturales.',
   },
   {
-    icon: Megaphone,
-    title: 'Divulgación y Eventos',
-    desc: 'Elaborar, editar y publicar materiales en soporte papel, audiovisual o multimedia, así como organizar conferencias, seminarios, coloquios y cursos relacionados.',
+    icon: GraduationCap,
+    title: 'Gestión Documental y Educación Virtual',
+    desc: 'Software y servicios para la digitalización, conservación y custodia de archivos bajo estrategias de «cero papel», y desarrollo de objetos virtuales de aprendizaje (OVA) y capacitación electrónica.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Apoyo Social, Mitigación y Transporte',
+    desc: 'Colaboración con el Estado en proyectos de paz, salud y servicios públicos, mitigación de efectos de sucesos catastróficos o epidemiológicos, y servicios de transporte de carga, mercancías y pasajeros.',
   },
 ]
 
@@ -75,8 +83,8 @@ export default function HomePage() {
           </h1>
 
           <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Potenciamos el beneficio social y la competitividad empresarial a través de la
-            investigación, el desarrollo y la innovación tecnológica (I+D+i) en TIC.
+            Promovemos y estimulamos la ciencia, la innovación, la tecnología, la educación y el
+            desarrollo para mejorar la competitividad y la productividad de Colombia.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -108,15 +116,15 @@ export default function HomePage() {
             <h2 className="section-title">Sobre Nosotros</h2>
             <div className="w-16 h-1 bg-gold-500 rounded-full mx-auto mb-6" />
             <p className="text-slate-600 leading-relaxed text-lg mb-4">
-              La Fundación CITEDCO (FUNCITEDCO) es una entidad sin ánimo de lucro dedicada a la
-              investigación, el desarrollo y la innovación tecnológica (I+D+i) en TIC, generando y
-              transfiriendo conocimiento de alto valor añadido.
+              La Fundación CITEDCO (FUNCITEDCO) es una entidad sin ánimo de lucro cuyo propósito es la
+              promoción y el estímulo de la ciencia, la innovación, la tecnología, la educación y el
+              desarrollo.
             </p>
             <p className="text-slate-600 leading-relaxed">
-              Impulsamos la sociedad de la información, el emprendimiento digital y la transformación
-              tecnológica mediante la cooperación estratégica entre los sectores público, privado y
-              académico, a nivel nacional e internacional, con plena transparencia en la gestión de
-              los recursos que nos son confiados.
+              Implementamos planes, programas y proyectos que fomentan y generan conocimiento,
+              articulando y mejorando la competitividad y la productividad de Colombia desde los
+              campos institucional, científico, productivo, cultural, investigativo y tecnológico,
+              con plena transparencia en la gestión de los recursos que nos son confiados.
             </p>
           </div>
         </div>
@@ -143,12 +151,12 @@ export default function HomePage() {
                 <h3 className="text-xl font-bold text-navy-900">Objeto Social</h3>
               </div>
               <p className="text-slate-600 leading-relaxed">
-                Somos una fundación dedicada a potenciar el beneficio social y la competitividad
-                empresarial a través de la investigación, el desarrollo y la innovación tecnológica
-                en TIC (I+D+i). Nos comprometemos a generar y transferir conocimiento de alto valor
-                añadido, impulsando la sociedad de la información, el emprendimiento digital y la
-                transformación tecnológica mediante la cooperación estratégica entre los sectores
-                público, privado y académico a nivel nacional e internacional.
+                La Fundación CITEDCO tiene como propósito fundamental la promoción y el estímulo de
+                la ciencia, la innovación, la tecnología, la educación y el desarrollo. Para ejecutar
+                su misión institucional, implementa planes, programas y proyectos que fomenten y
+                generen conocimiento, buscando articular y mejorar la competitividad y la
+                productividad de Colombia desde los campos de fortalecimiento institucional,
+                científico, productivo, cultural, investigativo y tecnológico.
               </p>
             </div>
 
@@ -161,12 +169,13 @@ export default function HomePage() {
                 <h3 className="text-xl font-bold text-navy-900">Visión</h3>
               </div>
               <p className="text-slate-600 leading-relaxed">
-                Para el año 2032, el Centro de Innovación INNOVALIA será reconocido como un nodo
-                líder y referente en la transformación digital de las organizaciones y la
-                administración electrónica en la región. Consolidaremos un ecosistema tecnológico
-                PYME altamente competitivo, apalancado en la investigación cooperativa, la formación
-                especializada de vanguardia y la ejecución de proyectos de alto impacto que integren
-                la ciencia, la gestión del conocimiento y la apropiación tecnológica social.
+                Para el año 2032, la Fundación CITEDCO será reconocida a nivel nacional como un aliado
+                estratégico e instrumental líder en transformación digital, gestión del conocimiento y
+                ejecución de políticas tecnológicas públicas. Nos proyectamos como el principal motor
+                de innovación para la optimización de procesos mediante tecnologías de vanguardia e
+                infraestructuras telemáticas de alta velocidad, consolidando un modelo operativo
+                sostenible que responda con agilidad a las metas de desarrollo, la descentralización y
+                las necesidades estratégicas del Estado y la empresa privada.
               </p>
             </div>
           </div>
@@ -231,15 +240,30 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="max-w-md mx-auto card text-center space-y-4">
-            <p className="text-slate-500 text-sm">Correo electrónico</p>
-            <a
-              href="mailto:info@citedco.org"
-              className="text-navy-900 font-semibold hover:text-gold-600 transition-colors"
-            >
-              info@citedco.org
-            </a>
-            {/* TODO: Agregar más información de contacto: dirección, teléfono, redes sociales */}
+          <div className="max-w-md mx-auto card space-y-5">
+            <div className="flex items-start gap-3">
+              <div className="w-10 h-10 bg-navy-50 rounded-lg flex items-center justify-center shrink-0">
+                <MapPin className="w-5 h-5 text-navy-900" />
+              </div>
+              <div>
+                <p className="text-slate-500 text-sm">Dirección</p>
+                <p className="text-navy-900 font-semibold">Carrera 13 # 83-19, Bogotá, Colombia</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <div className="w-10 h-10 bg-navy-50 rounded-lg flex items-center justify-center shrink-0">
+                <Mail className="w-5 h-5 text-navy-900" />
+              </div>
+              <div>
+                <p className="text-slate-500 text-sm">Correo electrónico</p>
+                <a
+                  href="mailto:administrador@fundacioncitedco.com"
+                  className="text-navy-900 font-semibold hover:text-gold-600 transition-colors"
+                >
+                  administrador@fundacioncitedco.com
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
