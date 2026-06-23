@@ -38,13 +38,15 @@ function SidebarContent({
       {/* Brand */}
       <div className="flex items-center justify-between px-5 py-5 border-b border-navy-800">
         <div className="flex items-center gap-2.5 min-w-0">
-          <Image
-            src="/logo-mark-white.png"
-            alt="CITEDCO"
-            width={127}
-            height={200}
-            className="h-8 w-auto shrink-0"
-          />
+          <div className="bg-white rounded-md p-1 shrink-0">
+            <Image
+              src="/logo-mark.png"
+              alt="CITEDCO"
+              width={170}
+              height={171}
+              className="h-7 w-auto"
+            />
+          </div>
           <div className="min-w-0">
             <p className="text-white text-xs font-semibold leading-tight truncate">
               Fundación CITEDCO

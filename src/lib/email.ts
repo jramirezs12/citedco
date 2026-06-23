@@ -61,8 +61,8 @@ function buildHtml(info: DownloadNotification): string {
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#ffffff;border-radius:14px;overflow:hidden;border:1px solid #e4e4e7;">
         <!-- Header -->
         <tr>
-          <td style="background:#18294d;padding:24px 28px;">
-            <img src="${SITE_URL}/logo-citedco-white.png" alt="Fundación CITEDCO" height="34" style="height:34px;display:block;" />
+          <td style="background:#ffffff;padding:22px 28px;border-bottom:3px solid #5fa82d;">
+            <img src="${SITE_URL}/logo-citedco.png" alt="Fundación CITEDCO" height="42" style="height:42px;display:block;" />
           </td>
         </tr>
         <!-- Body -->

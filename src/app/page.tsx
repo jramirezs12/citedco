@@ -63,14 +63,16 @@ export default function HomePage() {
         <div className="absolute bottom-20 left-10 w-96 h-96 rounded-full bg-gold-600/10 blur-3xl pointer-events-none" />
 
         <div className="section-container relative z-10 py-32 text-center">
-          <Image
-            src="/logo-citedco-white.png"
-            alt="Fundación CITEDCO"
-            width={535}
-            height={200}
-            priority
-            className="h-20 sm:h-24 w-auto mx-auto mb-8"
-          />
+          <div className="inline-block bg-white rounded-2xl px-6 py-4 mb-8 shadow-lg">
+            <Image
+              src="/logo-citedco.png"
+              alt="Fundación CITEDCO"
+              width={366}
+              height={230}
+              priority
+              className="h-24 sm:h-28 w-auto"
+            />
+          </div>
 
           <span className="inline-block mb-6 text-xs font-semibold tracking-widest text-gold-500 uppercase border border-gold-500/40 rounded-full px-4 py-1.5">
             Innovación · Tecnología · I+D+i · Colombia

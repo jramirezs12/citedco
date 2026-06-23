@@ -11,17 +11,19 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand */}
           <div className="space-y-4">
-            <Image
-              src="/logo-citedco-white.png"
-              alt="Fundación CITEDCO"
-              width={535}
-              height={200}
-              className="h-12 w-auto"
-            />
+            <div className="inline-block bg-white rounded-xl px-4 py-3">
+              <Image
+                src="/logo-citedco.png"
+                alt="Fundación CITEDCO"
+                width={366}
+                height={230}
+                className="h-12 w-auto"
+              />
+            </div>
             <p className="text-sm leading-relaxed text-slate-400">
-              Entidad sin ánimo de lucro dedicada a la investigación, el desarrollo y la innovación
-              tecnológica (I+D+i) en TIC, impulsando la transformación digital y el emprendimiento
-              mediante la cooperación entre los sectores público, privado y académico.
+              Entidad sin ánimo de lucro dedicada a la promoción y el estímulo de la ciencia, la
+              innovación, la tecnología, la educación y el desarrollo, articulando la competitividad
+              y la productividad de Colombia.
             </p>
           </div>
 
