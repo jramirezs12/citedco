@@ -52,16 +52,15 @@ export default function LoginPage() {
       <div className="w-full max-w-sm">
         {/* Logo */}
         <div className="text-center mb-8">
-          <div className="inline-block bg-white rounded-xl px-4 py-3 mb-4">
-            <Image
-              src="/logo-citedco.png"
-              alt="Fundación CITEDCO"
-              width={366}
-              height={230}
-              priority
-              className="h-12 w-auto"
-            />
-          </div>
+          <Image
+            src="/logo-mark.png"
+            alt="Fundación CITEDCO"
+            width={170}
+            height={171}
+            priority
+            className="h-16 w-auto mx-auto mb-3 drop-shadow-2xl"
+          />
+          <p className="text-white font-bold text-lg">Fundación CITEDCO</p>
           <p className="text-slate-400 text-sm mt-1">Panel de Administración</p>
         </div>
 

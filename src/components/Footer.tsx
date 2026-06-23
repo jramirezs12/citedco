@@ -11,14 +11,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="inline-block bg-white rounded-xl px-4 py-3">
+            <div className="flex items-center gap-2.5">
               <Image
-                src="/logo-citedco.png"
+                src="/logo-mark.png"
                 alt="Fundación CITEDCO"
-                width={366}
-                height={230}
-                className="h-12 w-auto"
+                width={170}
+                height={171}
+                className="h-10 w-auto"
               />
+              <span className="font-bold text-white text-lg leading-tight">
+                Fundación<br />
+                <span className="text-sm font-semibold text-slate-400">CITEDCO</span>
+              </span>
             </div>
             <p className="text-sm leading-relaxed text-slate-400">
               Entidad sin ánimo de lucro dedicada a la promoción y el estímulo de la ciencia, la

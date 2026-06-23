@@ -63,14 +63,15 @@ export default function HomePage() {
         <div className="absolute bottom-20 left-10 w-96 h-96 rounded-full bg-gold-600/10 blur-3xl pointer-events-none" />
 
         <div className="section-container relative z-10 py-32 text-center">
-          <div className="inline-block bg-white rounded-2xl px-6 py-4 mb-8 shadow-lg">
+          <div className="relative inline-flex items-center justify-center mb-6">
+            <div className="absolute w-44 h-44 rounded-full bg-gold-500/20 blur-3xl" aria-hidden="true" />
             <Image
-              src="/logo-citedco.png"
+              src="/logo-mark.png"
               alt="Fundación CITEDCO"
-              width={366}
-              height={230}
+              width={170}
+              height={171}
               priority
-              className="h-24 sm:h-28 w-auto"
+              className="relative h-28 sm:h-32 w-auto drop-shadow-2xl"
             />
           </div>
 
